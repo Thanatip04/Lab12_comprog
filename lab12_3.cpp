@@ -1,5 +1,4 @@
 #include<iostream>
-
 using namespace std;
 
 void mySwap(int &,int &); 
@@ -15,3 +14,9 @@ int main(){
 	
 	return 0;
 }
+
+void mySwap(int &x,int &y){
+	int z = x ;
+	x = y ;
+	y = z ;
+} 
